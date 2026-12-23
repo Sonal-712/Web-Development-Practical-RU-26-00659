@@ -25,29 +25,3 @@ A structured repository containing the five unit-wise laboratory practicals for 
 
 ---
 
-## Repository Structure
-
-```text
-web-dev-lab-ru100/
-├── README.md
-├── .gitignore
-├── practical-01-profile/
-│   ├── index.html
-│   └── sujal-photo.jpeg
-├── practical-02-event-registration/
-│   └── index.html
-├── practical-03-student-card/
-│   ├── index.html
-│   ├── style.css
-│   └── sujal-photo.jpeg
-├── practical-04-calculator/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-└── practical-05-portfolio/
-    ├── index.html
-    ├── style.css
-    ├── script.js
-    └── assets/
-        └── sujal-photo.jpeg
-#
